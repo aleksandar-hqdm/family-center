@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Scratch PDF/HTML verification renders
+listing/verify_*.png
+listing/v2_*.png
+
+# OS
+Thumbs.db
+.DS_Store
