@@ -7,7 +7,7 @@ self-funding business plus a grant-funded non-profit (the Center for Family Cult
 Personal project. Self-contained, not connected to any other repository.
 
 ## Deliverables
-- `family-center-business-plan.html` — the full plan + design lookbook (open in a browser, or serve locally).
+- `index.html` — the full plan + design lookbook (open in a browser, or serve locally). Served at the GitHub Pages root.
 - `Center-for-Family-Culture-Plan.pdf` — print/share version of the expanded plan.
 - `funding-opportunities.xlsx` — 54 verified local + international funding opportunities (filter Priority = A).
 - `skopje-family-center-model.xlsx` — interactive financial model (launch budget, 6-month cashflow, capital stack).
@@ -30,9 +30,9 @@ python build_plan_v2.py
 Serve locally:
 ```
 python -m http.server 8799 --directory .
-# then open http://localhost:8799/family-center-business-plan.html
+# then open http://localhost:8799/index.html
 ```
 Regenerate the PDF (headless Edge or Chrome):
 ```
-msedge --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=Center-for-Family-Culture-Plan.pdf file:///C:/Users/User/family-center/family-center-business-plan.html
+msedge --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=Center-for-Family-Culture-Plan.pdf file:///C:/Users/User/family-center/index.html
 ```

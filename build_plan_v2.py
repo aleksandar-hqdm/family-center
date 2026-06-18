@@ -7,7 +7,7 @@ except ImportError:
     from PIL import Image
 
 R = r"C:\Users\User\family-center\renders"
-OUT = r"C:\Users\User\family-center\family-center-business-plan.html"
+OUT = r"C:\Users\User\family-center\index.html"
 
 def img(name, maxw=1400, q=82):
     im = Image.open(os.path.join(R, name)).convert("RGB")
